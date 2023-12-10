@@ -13,3 +13,9 @@
 # index.html
 
 * index.htmlにメンバーの自己紹介を書きます
+
+## Tips
+
+* git commitする際にissueに紐づける。
+
+`git commit -m 'feat: xxxxxx. #イシュー番号'`
