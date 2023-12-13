@@ -27,3 +27,11 @@
 * git commitする際にissueに紐づける。
 
 `git commit -m 'feat: xxxxxx. #イシュー番号'`
+
+* 消えてもいいから元の状態に戻したい場合
+
+`git reset --hard HEAD^`
+
+* 指定するファイルだけもとに戻したい場合
+
+`git checkout /path/to/file`
