@@ -14,9 +14,14 @@
 
 * Settings -> Branchesからルールを追加
 
-## index.html
+## 振り返り（2023/12/15）
 
-* index.htmlにメンバーの自己紹介を書きます
+* Keep
+
+* Problem
+
+* Try
+
 
 ## Tips
 
