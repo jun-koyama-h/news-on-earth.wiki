@@ -14,6 +14,12 @@
 
 * Settings -> Branchesからルールを追加
 
+## 参考URL
+
+* [Google Cloud Translation APIの用語集機能を試してみる](https://tech.aptpod.co.jp/entry/2020/12/18/100000)。
+
+
+
 ## 振り返り（2023/12/15）
 
 * Keep<br>
