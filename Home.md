@@ -10,6 +10,12 @@
 
 * Settings -> Automatically delete head branchesにチェックを入れました。
 
+## ストーリーポイント（Estimate）
+
+* 課題の大きさを表し下記の値を設定します。
+
+1, 2, 3, 5, 8, 13, 21, 40
+
 ## Pull Requestをマージした際、ブランチを消すように設定しました。
 
 * Settings -> Branchesからルールを追加
