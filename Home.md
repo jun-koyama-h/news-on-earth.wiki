@@ -35,6 +35,9 @@
 
 * [Get started In this guide, you will get started with Cloudflare Pages, and deploy your first website to the Pages platform.](https://developers.cloudflare.com/pages/get-started/guide/)
 
+## スプリント計画（Sprint 1）
+
+
 ## 振り返り（2023/12/22）
 
 * Keep  
@@ -53,7 +56,7 @@
 （小山）サーバレスに挑戦する    
 （友廣）  
 （川辺）
-（嵯峨）アプリ開発に貢献する
+（嵯峨）アプリ開発に貢献する  
 
 
 ## 振り返り（2023/12/15）
