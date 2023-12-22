@@ -14,7 +14,42 @@
 1. developmentからmainブランチへPullRequestを作成する。
 1. mainブランチへマージする。（嵯峨さんCloudflareにデプロイされます）
 
-* Settings -> Automatically delete head branchesにチェックを入れました。
+## GitHub ブランチ名のつけ方（わりとよく悩みます）
+
+* 機能/修正を追加する場合
+
+feature/xxxxxxxxxx  
+
+* バグフィックスをする場合
+
+bugfix/xxxxxxxxxx  
+
+* ホットフィックスをあてる場合
+
+hotfix/xxxxxxxxxx  
+
+## コミットログのつけ方（※コミット単位はできるだけ細かくしましょう。コミット名で何をしているかわかるようにしましょう。PullRequestの単位も細かくしましょう。）
+
+* ファイルを追加する場合
+
+add: 追加したファイル
+
+* 機能を追加する場合
+
+feat: 追加した機能  
+
+* 修正する場合
+
+fix: 修正した内容  
+例）fix: typo xxxx.
+
+
+* 削除する場合
+
+del: 削除した内容
+
+
+
 
 ## ストーリーポイント（Estimate）
 
