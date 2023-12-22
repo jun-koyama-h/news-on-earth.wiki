@@ -49,8 +49,8 @@ Reactに落とし込むところまで
 > *　API提供のニュースサイトPickUP（川辺）
 
 * バック
-> *frontからserverless Javascriptを呼べるかテストをしたい（小山さん）
-> *Cloudflare　dev準備（小山、（嵯峨））<br>
+> * frontからserverless Javascriptを呼べるかテストをしたい（小山）<br>
+> * Cloudflare　dev準備（小山、（嵯峨））<br>
 sprint reviewは商用ブランチで行う
 > * dev用のmainブランチを切る（小山、川辺）
 
