@@ -1,12 +1,18 @@
 # コラボレイティブ開発特論グループ１のWikiです。
 
-## GitHub Pagesの設定
+## GitHub デフォルトブランチ変更のお知らせ
 
-* PagesのBuild and DeploymentでSource->GitHub Actionsを選択
+### デフォルトブランチを「development」にしました。
 
-* Static HTMLをConfigureしてcommitしました。
-
-## マージしたブランチを消すように変更しました。
+* mainにはdevelopmentブランチからPullRequestを作ってください。  
+  
+流れはこのようになります。
+1. developmentを最新にする。
+1. developmentから派生したブランチを作る。
+1. 派生したブランチをpushしてdevelopmentに対してPullRequestを作成する。
+1. PullRequestをマージする。（小山のCloudflare開発環境にデプロイされる予定です）
+1. developmentからmainブランチへPullRequestを作成する。
+1. mainブランチへマージする。（嵯峨さんCloudflareにデプロイされます）
 
 * Settings -> Automatically delete head branchesにチェックを入れました。
 
