@@ -72,8 +72,6 @@ del: 削除した内容
 
 ## 参考URL
 
-* [Google Cloud Translation APIの用語集機能を試してみる](https://tech.aptpod.co.jp/entry/2020/12/18/100000)
-
 * [Get started In this guide, you will get started with Cloudflare Pages, and deploy your first website to the Pages platform.](https://developers.cloudflare.com/pages/get-started/guide/)
 
 ## スプリント計画（Sprint 1）
