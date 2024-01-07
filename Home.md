@@ -219,4 +219,5 @@ sprint reviewは商用ブランチで行う
 `git checkout /path/to/file`
 
 ## troubleshoots
-* [Docker Desktop startingが終わらないとき](https://qiita.com/azumi_/items/c544f9b44e1cdb8c6fe0)
+* Windows 10で動かしている Docker Desktop が起動しない
+[Docker Desktop startingが終わらないとき](https://zenn.dev/karaage0703/articles/e30c9614a55bdb)
