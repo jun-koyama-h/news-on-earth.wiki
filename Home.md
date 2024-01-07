@@ -217,3 +217,6 @@ sprint reviewは商用ブランチで行う
 * 指定するファイルだけもとに戻したい場合
 
 `git checkout /path/to/file`
+
+## troubleshoots
+* [Docker Desktop startingが終わらないとき](https://qiita.com/azumi_/items/c544f9b44e1cdb8c6fe0)
