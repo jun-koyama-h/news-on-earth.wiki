@@ -3,57 +3,6 @@
 ## プロジェクトはこちら
 [バックログ](https://github.com/users/jun-koyama-h/projects/2)
 
-## GitHub デフォルトブランチ変更のお知らせ
-
-### デフォルトブランチを「development」にしました。
-
-* mainにはdevelopmentブランチからPullRequestを作ってください。  
-  
-流れはこのようになります。
-1. developmentを最新にする。
-1. developmentから派生したブランチを作る。
-1. 派生したブランチをpushしてdevelopmentに対してPullRequestを作成する。
-1. PullRequestをマージする。（小山のCloudflare開発環境にデプロイされる予定です）
-1. developmentからmainブランチへPullRequestを作成する。
-1. mainブランチへマージする。（嵯峨さんCloudflareにデプロイされます）
-
-## GitHub ブランチ名のつけ方（わりとよく悩みます）
-
-* 機能/修正を追加する場合
-
-feature/xxxxxxxxxx  
-
-* バグフィックスをする場合
-
-bugfix/xxxxxxxxxx  
-
-* ホットフィックスをあてる場合
-
-hotfix/xxxxxxxxxx  
-
-## コミットログのつけ方（※コミット単位はできるだけ細かくしましょう。コミット名で何をしているかわかるようにしましょう。PullRequestの単位も細かくしましょう。）
-
-* ファイルを追加する場合
-
-add: 追加したファイル
-
-* 機能を追加する場合
-
-feat: 追加した機能  
-
-* 修正する場合
-
-fix: 修正した内容  
-例）fix: typo xxxx.
-
-
-* 削除する場合
-
-del: 削除した内容
-
-
-
-
 ## ストーリーポイント（Estimate）
 
 * 課題の大きさを表し下記の値を設定します。
@@ -67,15 +16,6 @@ del: 削除した内容
 |8|大きい|1週間|適度|適度|
 |13|非常に大きい|1ヶ月間|高い|高い|
 
-
-
-## Pull Requestをマージした際、ブランチを消すように設定しました。
-
-* Settings -> Branchesからルールを追加
-
-## 参考URL
-
-* [Get started In this guide, you will get started with Cloudflare Pages, and deploy your first website to the Pages platform.](https://developers.cloudflare.com/pages/get-started/guide/)
 ## スプリント計画（Sprint 2）
 
 |日付|スプリント|計画|
@@ -201,6 +141,61 @@ sprint reviewは商用ブランチで行う
 （川辺）自分のできることは積極的に取り組む、先回ってやっていけるようにしたい、技術力上げたい、ダメそうだったら根を上げます  
 （嵯峨）アプリかインフラのどちらかから少しでもcommitしたい  
 
+## GitHub デフォルトブランチ変更のお知らせ
+
+### デフォルトブランチを「development」にしました。
+
+* mainにはdevelopmentブランチからPullRequestを作ってください。  
+  
+流れはこのようになります。
+1. developmentを最新にする。
+1. developmentから派生したブランチを作る。
+1. 派生したブランチをpushしてdevelopmentに対してPullRequestを作成する。
+1. PullRequestをマージする。（小山のCloudflare開発環境にデプロイされる予定です）
+1. developmentからmainブランチへPullRequestを作成する。
+1. mainブランチへマージする。（嵯峨さんCloudflareにデプロイされます）
+
+## GitHub ブランチ名のつけ方（わりとよく悩みます）
+
+* 機能/修正を追加する場合
+
+feature/xxxxxxxxxx  
+
+* バグフィックスをする場合
+
+bugfix/xxxxxxxxxx  
+
+* ホットフィックスをあてる場合
+
+hotfix/xxxxxxxxxx  
+
+## コミットログのつけ方（※コミット単位はできるだけ細かくしましょう。コミット名で何をしているかわかるようにしましょう。PullRequestの単位も細かくしましょう。）
+
+* ファイルを追加する場合
+
+add: 追加したファイル
+
+* 機能を追加する場合
+
+feat: 追加した機能  
+
+* 修正する場合
+
+fix: 修正した内容  
+例）fix: typo xxxx.
+
+
+* 削除する場合
+
+del: 削除した内容
+
+## Pull Requestをマージした際、ブランチを消すように設定しました。
+
+* Settings -> Branchesからルールを追加
+
+## 参考URL
+
+* [Get started In this guide, you will get started with Cloudflare Pages, and deploy your first website to the Pages platform.](https://developers.cloudflare.com/pages/get-started/guide/)
 
 
 ## Tips
