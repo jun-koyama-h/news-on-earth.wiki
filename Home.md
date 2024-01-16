@@ -226,6 +226,10 @@ del: 削除した内容
 
 
 ## Tips
+* tagを新しく切る
+
+`git tag -a v0.0.1 -m 'Version 0.0.1'`  
+`git push origin v0.0.1`
 
 * ブランチを作成し移動する。
 
